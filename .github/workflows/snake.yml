@@ -18,6 +18,9 @@ jobs:
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          # A personal token lets the snake see private-repo contributions too.
+          # Without SNAKE_TOKEN it falls back to public contributions only.
+          github_token: ${{ secrets.SNAKE_TOKEN || github.token }}
           outputs: |
             dist/github-snake.svg?color_snake=#0E7490&color_dots=#ebedf0,#b8dbe3,#7fbecd,#3c97ad,#0e7490
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#6CC6D8&color_dots=#161b22,#1f4b58,#2f7385,#4b9fb2,#6cc6d8
