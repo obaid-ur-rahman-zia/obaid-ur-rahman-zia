@@ -3,7 +3,7 @@
   <img alt="Obaid Ur Rahman Zia" src="assets/header-light.svg" width="100%" />
 </picture>
 
-I run [Plivix Technologies](https://plivix-tech.com), a small software studio I started in 2024. Most days I'm splitting time between product work at **Visiontillion**, managing the engineering team at **Switch2iTech**, and freelance projects for clients in the US, UK and Canada.
+I'm a Senior Software Engineer at **Morato Kitchens**, working remotely with their team in Burgas, Bulgaria. I also run [Plivix Technologies](https://plivix-tech.com), a small software studio I started in 2024, and take on freelance projects for clients in the US, UK and Canada.
 
 #### Things I've built
 
@@ -67,7 +67,7 @@ Most of my client work is in private repos, so this page only shows part of it.
 | Infra | Docker, Nginx, Linux VPS with Dokploy, AWS, n8n |
 | Mobile | React Native with Expo |
 
-BS Software Engineering from the University of Sargodha. I live in Pakistan and work remotely.
+BS Software Engineering from the University of Sargodha. I live in Pakistan and work remotely across time zones.
 
 Say hi at [obaid107333@gmail.com](mailto:obaid107333@gmail.com).
 
