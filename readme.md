@@ -206,6 +206,14 @@ Company website and lead-generation platform. First-page Google rankings with op
 
 ---
 
+## 💬 Dev Quote of the Day
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
+---
+
 ## 🤝 Let's Build Something
 
 <p align="center">
