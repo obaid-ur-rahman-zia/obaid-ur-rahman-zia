@@ -10,7 +10,7 @@ I'm a Senior Software Engineer at **Morato Kitchens**, working remotely with the
 Click any project to open it.
 
 <details>
-<summary><b>VStore AI</b>, turns a text prompt or photo into a model you can actually 3D print</summary>
+<summary><b>VStore AI</b> (built at Visiontillion), turns a text prompt or photo into a model you can actually 3D print</summary>
 <br/>
 
 The hard part wasn't generating the mesh, it was making it printable. The pipeline repairs geometry in headless Blender, validates it with Trimesh, scores printability, flags overhangs, and runs every job through an SQS queue so the site never blocks.
